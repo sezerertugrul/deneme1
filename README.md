@@ -441,3 +441,4 @@ Web4 revolution with
 daily checkin
 subscriber
 whole 
+holders, stakers
